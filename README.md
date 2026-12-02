@@ -14,7 +14,11 @@ selected. One click opens them all together on Blue Letter Bible in your transla
 It keeps a running **verse log** (a Markdown file) of what you open, and a
 **Practice** page helps you memorise those verses.
 
-## Install for yourself (no account or fee)
+## Install
+
+**[Get Verse Opener on the Chrome Web Store](https://chromewebstore.google.com/detail/verse-opener-bible-refere/boegcolghcmaebelcgalnnbcapkekknl)** (Chrome and Brave).
+
+### Or load it from this folder (no account needed)
 
 1. Open `brave://extensions` (or `chrome://extensions`).
 2. Turn on **Developer mode** (top right).
@@ -101,8 +105,8 @@ This is the version that works on a phone (phone browsers don't run extensions).
 
 - **Developer mode / Load unpacked** (as above) works for anyone, but each person has
   to do it, and it doesn't update itself.
-- **Chrome Web Store**: the normal route for Brave and Chrome users. One-time US$5
-  developer registration, then a review. Brave installs from the Chrome Web Store.
+- **Chrome Web Store**: the normal route for Brave and Chrome users. Brave installs from the
+  Chrome Web Store. Version 0.4.0 is published: [Verse Opener](https://chromewebstore.google.com/detail/verse-opener-bible-refere/boegcolghcmaebelcgalnnbcapkekknl).
 - **Your own website**: Chrome and Brave on Windows and Mac only install extensions
   from the Chrome Web Store, so a download link on your site can't install it for
   them (Linux has an awkward exception). Hosting the Practice page needs no store.
