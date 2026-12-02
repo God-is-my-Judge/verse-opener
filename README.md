@@ -1,6 +1,6 @@
 # Verse Opener (Bible references to Blue Letter Bible)
 
-Not affiliated with Blue Letter Bible. Folder name kept as `bible-ref-blb`.
+Not affiliated with Blue Letter Bible.
 
 Browser extension (Chromium: Brave, Chrome, Edge). Click the toolbar button and it
 lists every Bible reference on the page, or in your selection if you have text
