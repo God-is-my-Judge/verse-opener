@@ -1,9 +1,3 @@
-> Review update, 19 November 2026 (0.3.1): imported source links are validated and
-> privacy disclosures now explain browser preference syncing and requests to BLB.
-> The one-click text reader remains a permission question; it is not cleared for
-> public distribution. See [the review](../LEGAL-AND-IMPROVEMENTS-REVIEW.md) and
-> [the local privacy policy](privacy.html).
-
 # Verse Opener (Bible references to Blue Letter Bible)
 
 Not affiliated with Blue Letter Bible. Folder name kept as `bible-ref-blb`.
